@@ -1,0 +1,255 @@
+:root {
+    --primary-color: #6c5ce7;
+    --secondary-color: #00b894;
+    --danger-color: #d63031;
+    --warning-color: #fdcb6e;
+    --dark-bg: #2d3436;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+    background: linear-gradient(90deg, #2d3436 0%, #636e72 100%) !important;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    font-size: 1.5rem !important;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.container {
+    padding: 20px;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: white;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.card-header {
+    border-radius: 12px 12px 0 0 !important;
+    padding: 1rem;
+    font-weight: 600;
+}
+
+.card-header.bg-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+}
+
+.card-header.bg-success {
+    background: linear-gradient(135deg, #00b894 0%, #00cec9 100%) !important;
+}
+
+.card-header.bg-info {
+    background: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%) !important;
+}
+
+.card-header.bg-warning {
+    background: linear-gradient(135deg, #fdcb6e 0%, #e17055 100%) !important;
+    color: #2d3436 !important;
+}
+
+#webcam,
+#detectionCanvas {
+    min-height: 300px;
+    background: #f0f0f0;
+    object-fit: cover;
+}
+
+.btn {
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(102, 126, 234, 0.4);
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #00b894 0%, #00cec9 100%);
+    color: white;
+}
+
+.btn-success:hover {
+    background: linear-gradient(135deg, #00cec9 0%, #00b894 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 184, 148, 0.4);
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #d63031 0%, #e84393 100%);
+    color: white;
+}
+
+.btn-danger:hover {
+    background: linear-gradient(135deg, #e84393 0%, #d63031 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(214, 48, 49, 0.4);
+}
+
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+textarea.form-control {
+    border-radius: 8px;
+    border: 2px solid #e0e0e0;
+    padding: 12px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+textarea.form-control:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+.music-card {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    border-radius: 12px;
+    padding: 20px;
+    margin: 10px 0;
+    border-left: 5px solid #667eea;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.music-card:hover {
+    transform: translateX(10px);
+    box-shadow: 0 8px 16px rgba(102, 126, 234, 0.2);
+}
+
+.music-card h6 {
+    color: #2d3436;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.music-card p {
+    color: #636e72;
+    font-size: 0.9rem;
+    margin: 4px 0;
+}
+
+.emotion-badge {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: 600;
+    margin: 5px;
+    color: white;
+    font-size: 0.9rem;
+}
+
+.emotion-happy {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.emotion-sad {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
+
+.emotion-angry {
+    background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+}
+
+.emotion-surprised {
+    background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);
+}
+
+.emotion-neutral {
+    background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+}
+
+.emotion-fearful {
+    background: linear-gradient(135deg, #ff9a56 0%, #ff6a88 100%);
+}
+
+.emotion-disgusted {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.alert {
+    border-radius: 8px;
+    border: none;
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.spinner-border {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.text-muted {
+    color: #b2bec3 !important;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+
+    .card {
+        margin-bottom: 15px;
+    }
+
+    .navbar-brand {
+        font-size: 1.2rem !important;
+    }
+
+    #webcam,
+    #detectionCanvas {
+        min-height: 250px;
+    }
+}
